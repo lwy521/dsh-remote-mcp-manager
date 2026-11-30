@@ -1,8 +1,5 @@
 # dsh-remote-mcp-manager
 
-[![Release](https://img.shields.io/github/v/release/dsh-remote-mcp-manager?label=release)](https://github.com/lwy521/dsh-remote-mcp-manager/releases)
-[![Checks](https://github.com/kingcharleslzy-ai/dsh-purge/actions/workflows/community.yml/badge.svg)](https://github.com/kingcharleslzy-ai/dsh-purge/actions/workflows/community.yml)
-
 DSH 设置页里的 **MCP 管理器**面板。它不自己实现 MCP 连接，而是读写 DSH 官方的
 `@deepseek-ai/dsh-mcp-manager`，所以挂载、重连、探测、生命周期全部由官方负责，插件只提供界面。
 
