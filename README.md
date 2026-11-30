@@ -1,7 +1,6 @@
 # dsh-remote-mcp-manager
 
 [![Release](https://img.shields.io/github/v/release/lwy521/dsh-remote-mcp-manager?label=release)](https://github.com/lwy521/dsh-remote-mcp-manager/releases)
-
 ![下载量](https://img.shields.io/github/downloads/lwy521/dsh-remote-mcp-manager/total?logo=github)
 ![许可证](https://img.shields.io/badge/License-GPLv3-blue.svg)
 <a href="https://github.com/ccch1mneyyy/dsh-go/stargazers"><img alt="GitHub Star 数" src="https://img.shields.io/github/stars/lwy521/dsh-remote-mcp-manager?style=flat-square&logo=github&label=Star&color=4B67B4&labelColor=2B3245"></a>
