@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "MCP 管理",
-    "description": "管理远程与本地 MCP 服务器，配置写在 cordis.patch.yml，保存后自动生效。"
+    "description": "在设置里管理 MCP 服务器：新增、编辑、删除、测试连接、重连；改完即时生效。"
   }
 }

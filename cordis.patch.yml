@@ -1,4 +1,8 @@
-# id: any unique id; name: must equal "name" in package.json.
+# dsh-remote-mcp-manager — bundle patch
+#
+# 单行插件：面板全在 lib/client.js，数据走官方 @deepseek-ai/dsh-mcp-manager
+# 与 settings 远程服务，宿主侧不需要额外行。
+
 - insert:
     - id: dsh-remote-mcp-manager
       name: dsh-remote-mcp-manager
