@@ -8,7 +8,7 @@
 DSH 设置页里的 **MCP 管理器**面板。它不自己实现 MCP 连接，而是读写 DSH 官方的
 `@deepseek-ai/dsh-mcp-manager`，所以挂载、重连、探测、生命周期全部由官方负责，插件只提供界面。
 
-## 它做什么
+## 它是什么
 
 设置 → **MCP 管理**：
 
@@ -34,7 +34,7 @@ DSH 设置页里的 **MCP 管理器**面板。它不自己实现 MCP 连接，�
 它**不**持有自己的存储、不建自己的 HTTP 路由、也不直接挂 MCP 客户端——唯一真源是官方的
 `config.servers`。禁用或卸载本插件，MCP 连接不受影响。
 
-## 安装
+## 安装方式
 
 作为 profile bundle 安装（`package.json` 的 `dsh.bundle.patch` + `dsh.client.platform=web`）：
 
@@ -46,11 +46,11 @@ DSH 设置页里的 **MCP 管理器**面板。它不自己实现 MCP 连接，�
 
 装好后**重启 DSH**（bundle 与 client 组件在宿主启动时装配），设置左侧会出现「MCP 管理」。
 
-## 兼容
+## 兼容版本
 
 - DSH Desktop `0.2.3`（`@deepseek-ai/dsh-mcp-manager` 0.2.3-alpha.2）
 - 仅前端，无宿主逻辑；不修改 DSH 源码
 
-## 许可
+## 许可证
 
 ![许可证](https://img.shields.io/badge/License-GPLv3-blue.svg)
