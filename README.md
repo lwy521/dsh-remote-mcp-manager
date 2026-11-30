@@ -1,6 +1,6 @@
 # dsh-remote-mcp-manager
 
-[![Release](https://img.shields.io/github/v/release/kingcharleslzy-ai/dsh-purge?label=release)](https://github.com/lwy521/dsh-remote-mcp-manager/releases)
+[![Release](https://img.shields.io/github/v/release/lwy521/dsh-remote-mcp-manager?label=release)](https://github.com/lwy521/dsh-remote-mcp-manager/releases)
 
 ![下载量](https://img.shields.io/github/downloads/lwy521/dsh-remote-mcp-manager/total?logo=github)
 ![许可证](https://img.shields.io/badge/License-GPLv3-blue.svg)
