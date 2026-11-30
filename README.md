@@ -1,6 +1,6 @@
 # dsh-remote-mcp-manager
 
-[![Release](https://img.shields.io/github/v/release/kingcharleslzy-ai/dsh-purge?label=release)](https://github.com/lwy521/dsh-remote-mcp-manager/releases)
+[![Release](https://img.shields.io/github/v/release/dsh-remote-mcp-manager?label=release)](https://github.com/lwy521/dsh-remote-mcp-manager/releases)
 [![Checks](https://github.com/kingcharleslzy-ai/dsh-purge/actions/workflows/community.yml/badge.svg)](https://github.com/kingcharleslzy-ai/dsh-purge/actions/workflows/community.yml)
 
 DSH 设置页里的 **MCP 管理器**面板。它不自己实现 MCP 连接，而是读写 DSH 官方的
